@@ -6,4 +6,5 @@ h1. Todo
 ** latin 
 ** ethiopic
 # redo arabic mapping file from beginning.
+# "go" mapping in ethiopic layout -> "U+130E":http://unicode-table.com/en/130E/; but need to allow typing of alternative character for "go" -> "U+1310":http://unicode-table.com/en/1310/
 
