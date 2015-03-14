@@ -7,30 +7,3 @@ h1. Todo
 ** ethiopic
 # redo arabic mapping file from beginning.
 # "go" mapping in ethiopic layout -> "U+130E":http://unicode-table.com/en/130E/; but need to allow typing of alternative character for "go" -> "U+1310":http://unicode-table.com/en/1310/
-
-====
-
-h2. Installation
-
-h3. Keyman and Encoding converters
-
-# install keyman + Harari Latin keyboard package
-# Downlaod and install Harrai ethiopic or Arabic keyboards is required
-# Install SIL Encoding converters
-# Install Harari mapping files
-
-h3. MSKLC keybaord layout
-
-# Install Harari Latin keyboard
-# Configure keyboard
-# Install additional fonts (Latin, Ethiopic, Arabic)
-# Install SIL Encoding converters
-# Install Harari mapping files
-
-h3. OSX
-# Install Harari Latin Keyboard bundle
-# Configure keyboard
-
-h3. Android
-
-h3. iOS
