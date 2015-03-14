@@ -7,7 +7,7 @@ h3. Keyman and Encoding converters
 # Install SIL Encoding converters
 # Install Harari mapping files
 
-h3. MSKLC keybaord layout
+h3. MSKLC keyboard layout
 
 # Install Harari Latin keyboard
 # Configure keyboard
