@@ -2,7 +2,7 @@ h2. Windows
 
 h3. Keyman and Encoding converters
 
-# install keyman + Harari Latin keyboard package
+# install "keyman + Harari Latin keyboard package":http://www.tavultesoft.com/keyman/downloads/keyboards/details.php?KeyboardID=614
 # Downlaod and install Harrai ethiopic or Arabic keyboards is required
 # Install SIL Encoding converters
 # Install Harari mapping files
