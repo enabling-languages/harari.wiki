@@ -3,9 +3,9 @@ h2. Windows
 h3. Keyman and Encoding converters
 
 # install "keyman + Harari Latin keyboard package":http://www.tavultesoft.com/keyman/downloads/keyboards/details.php?KeyboardID=614
-# Downlaod and install Harrai ethiopic or Arabic keyboards is required
-# Install SIL Encoding converters
-# Install Harari mapping files
+# Downlaod and install Harari "Ethiopic":http://www.tavultesoft.com/70/getstarted/?KeyboardID=615&KeyboardDownloadID=2072 or "Arabic":http://www.tavultesoft.com/70/getstarted/?KeyboardID=616&KeyboardDownloadID=2070 keyboards is required
+# Install SIL "Encoding converters":http://downloads.sil.org/EncodingConverters/SEC%204.0%20Web/SEC_FullInstall.exe
+# Install "Harari mapping files":https://github.com/enabling-languages/harari/blob/master/mapping/teckit/installer-package/har-latn2ethi.tec?raw=true
 
 h3. MSKLC keyboard layout
 
