@@ -1,3 +1,28 @@
 Welcome to the harari wiki!
 
 * [[Notes]]
+
+h2. Target platforms
+
+h3. Mobile
+
+* iOS (iPhone and iPad)
+* Pantech P9060 Pocket ???
+* Samsung Galaxy devices
+
+h3. Desktop
+
+* Windows  =>  7*; XP; 8.1; 8; Vista
+* Android
+* iOS
+* OSX
+* Linux
+
+
+h3. Browsers
+
+* Chrome
+* Internet explorer  => 11, 10, 8 (14.5%), 9
+* Safari
+* Firefox
+
