@@ -26,3 +26,9 @@ h3. Browsers
 * Safari
 * Firefox
 
+h3. Web server requirements 
+
+* Harari locale
+* web fonts
+* easy conversion (harari latin -> ethiopic)  .net  or js
+* web keyboards (KMW)
