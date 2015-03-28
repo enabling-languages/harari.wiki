@@ -18,7 +18,6 @@ h3. Desktop
 * OSX
 * Linux
 
-
 h3. Browsers
 
 * Chrome
@@ -27,6 +26,8 @@ h3. Browsers
 * Firefox
 
 h3. Web server requirements 
+
+Environment: 4.0 & 4.5 .Net framework ; iis7 ; mySQL 5
 
 * Harari locale
 * web fonts
