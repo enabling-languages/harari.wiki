@@ -12,7 +12,7 @@ h3. MSKLC keyboard layout
 # Install Harari Latin keyboard
 # Configure keyboard
 # Install additional fonts (Latin, Ethiopic, Arabic)
-# Install SIL Encoding converters
+# Install SIL TECkit
 # Install Harari mapping files
 
 h2. OSX
